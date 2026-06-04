@@ -1,0 +1,20 @@
+# Entornos virtuales locales
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache y compilaciones
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración de editores
+.vscode/
+.idea/
+.windsurf/
+
+# Temporal y logs
+*.log
+.DS_Store
